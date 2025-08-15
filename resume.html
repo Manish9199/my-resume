@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manish Kumar Resume</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        font-family: 'Times New Roman', Times, serif;
+        line-height: 1.6;
+        color: #2d3748;
+        background-color: #f7fafc;
+      }
+      .resume-container {
+        max-width: 900px;
+        margin: 0px auto;
+        background-color: #fff;
+        padding: 30px;
+        border-radius: 8px;
+      }
+      .header {
+        padding: 1rem;
+        text-align: center;
+        color: black;
+      }
+      .section-title {
+        font-size: 1.25rem;
+        font-weight: bold;
+        color: #1e40af;
+        text-transform: uppercase;
+        margin: 0 0 0.5rem;
+        border-bottom: 2px solid #bfdbfe;
+      }
+      .contact-info p {
+        font-size: 0.9rem;
+        margin-bottom: 0.5rem;
+      }
+      .contact-info a {
+        color: #1e40af;
+        text-decoration: none;
+      }
+      .contact-info a:hover {
+        text-decoration: underline;
+      }
+      .section-content {
+        margin-bottom: 1.5rem;
+      }
+      .section-content ul {
+        list-style-type: disc;
+        margin-left: 1.5rem;
+      }
+      .section-content li {
+        font-size: 0.95rem;
+        margin-bottom: 0.5rem;
+      }
+      .date {
+        font-weight: bold;
+        color: #4b5563;
+        font-size: 0.9rem;
+        margin-bottom: 0.25rem;
+      }
+      .item-title {
+        font-weight: bold;
+        font-size: 1rem;
+        color: #2d3748;
+      }
+      @media (max-width: 640px) {
+        .resume-container {
+          margin: 10px;
+          padding: 20px;
+        }
+        .header {
+          padding: 1.5rem;
+        }
+        .section-title {
+          font-size: 1.1rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="resume-container">
+      <!-- Header Section -->
+      <header class="header">
+        <h1 class="text-3xl font-bold">Manish Kumar</h1>
+        <div class="contact-info mt-2 text-sm">
+          <p>Noida , UP | kumarmanish46120@gmail.com | +91 9199055022</p>
+          <p>
+            <a href="https://sumitkumar-seven.vercel.app/" target="_blank"
+              >Portfolio</a
+            >
+            |
+            <a href="#" target="_blank">LinkedIn</a>
+            |
+            <a href="#" target="_blank">GitHub</a>
+          </p>
+        </div>
+      </header>
+
+      <!-- Summary Section -->
+      <section class="section-content px-6">
+        <h2 class="section-title">Professional Summary</h2>
+        <p class="text-sm">
+          Dynamic and motivated full-stack MERN developer skilled in building interactive, scalable, and secure web applications using MongoDB, Express.js, React, and Node.js. Proficient in modern web development practices, REST API integrations, and database design. Dedicated to crafting efficient solutions that solve real-world problems. Passionate about continuous learning and contributing to innovative development teams.
+        </p>
+      </section>
+
+      <!-- Work Experience Section -->
+      <section class="section-content px-6">
+        <h2 class="section-title">Work Experience</h2>
+
+        <div class="experience-item mb-6">
+          <div class="flex justify-between items-center">
+            <p class="item-title font-semibold">Full Stack Developer</p>
+            <p class="date text-sm text-gray-500">June 2025 – Present</p>
+          </div>
+          <p class="text-sm text-gray-600">
+            Pranshi Infra
+          </p>
+          <ul class="list-disc pl-5  text-gray-700">
+            <li>
+              Developed the official <strong>Pranshi Infra website</strong>, implementing responsive design, optimized performance, and modern UI components to enhance user engagement.
+            </li>
+            <li>
+              Created a <strong>Sales Report Management System</strong>  in collaboration with Kalkisoft, enabling efficient tracking, analysis, and visualization of sales data for improved business decision-making.
+            </li>
+            <li>
+              Utilized <strong>React, Node.js, and Tailwind CSS</strong> for the frontend and backend, ensuring secure, scalable, and maintainable solutions.
+            </li>
+          </ul>
+        </div>
+
+        <div class="experience-item mb-6">
+          <div class="flex justify-between items-center">
+            <p class="item-title font-semibold">Full Stack Developer Intern</p>
+            <p class="date text-sm text-gray-500">April 2024 – Dec 2024</p>
+          </div>
+          <p class="text-sm text-gray-600">
+            Dev Sanskriti Vishwavidyalaya, IAI, CAIR Lab
+          </p>
+          <ul class="list-disc pl-5 text-gray-700">
+            <li>
+              <strong>Astrowala.world LMS Platform:</strong> Developed an LMS
+              (Learning Management System) platform for Astrowala.world using
+              Node.js, React, and Tailwind CSS. Contributed to building
+              responsive interfaces and handling backend data flows to enhance
+              user experience and performance.
+            </li>
+            <li>
+              <strong>CAIR Website for SaaS Company:</strong> Built a
+              professional website for CAIR, a SaaS-based company, incorporating
+              responsive design, interactive components, and secure backend
+              integration. Used React and Node.js to create a seamless,
+              efficient platform for users.
+            </li>
+          </ul>
+        </div>
+
+        <div class="experience-item mb-6">
+          <div class="flex justify-between items-center">
+            <p class="item-title font-semibold">Python Development Intern</p>
+            <p class="date text-sm text-gray-500">Nov 2023 – Dec 2023</p>
+          </div>
+          <p class="text-sm text-gray-600">CodeClause Pvt. Ltd.</p>
+          <ul class="list-disc pl-5 text-gray-700">
+            <li>
+              <strong>Music Player :</strong> Developed a music player application using Python. Implemented audio playback, volume control, and play/pause functionality, providing a smooth and user-friendly listening experience.
+            </li>
+            <li>
+              <strong>URL Shortener :</strong> Built a Python-based URL shortener that converts long web addresses into concise links for easy sharing. Ensured fast performance and reliable link generation.
+            </li>
+            <li>
+              <strong>Voice Assistant :</strong> Created a Python-powered voice assistant capable of recognizing voice commands and performing predefined actions. Enhanced accessibility and provided hands-free task execution.
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section class="section-content px-6">
+        <h2 class="section-title text-2xl font-bold mb-4">Projects</h2>
+
+        <!-- Resumer -->
+        <div class="project-item mb-6">
+          <p class="item-title font-semibold text-lg">Resumer - AI-Powered Resume Reviewer</p>
+          <p class="text-sm text-blue-600"><a href="https://resumer-plum.vercel.app/" target="_blank" rel="noopener">Live Demo: https://resumer-plum.vercel.app/</a></p>
+          <ul class="list-disc pl-5  text-gray-700">
+            <li>Developed an AI-assisted resume reviewer using <strong>React</strong> for the frontend and <strong>Puter.js</strong> for serverless backend, enabling users to input job details and upload resumes for instant analysis.</li>
+            <li>Implemented scoring system for resume quality across Tone, Content, Structure, Skills, and ATS Readiness, providing actionable feedback to enhance recruiter and ATS compatibility.</li>
+            <li>Utilized <strong>Tailwind CSS</strong> for responsive UI and optimized user experience for seamless resume analysis.</li>
+            <li><strong>Technologies:</strong> React, Tailwind CSS, Puter.js</li>
+          </ul>
+        </div>
+
+        <!-- Grocery App (MERN) -->
+        <div class="project-item mb-6">
+          <p class="item-title font-semibold text-lg">Grocery E-Commerce Platform (MERN Stack)</p>
+          <p class="text-sm text-blue-600">
+            <a href="https://ecommerse-m-avgr.vercel.app/" target="_blank" rel="noopener">Live Demo: https://ecommerse-m-avgr.vercel.app/</a> | 
+            <a href="https://ecommerse-m-avgr.vercel.app/seller" target="_blank" rel="noopener">Admin Panel: https://ecommerse-m-avgr.vercel.app/seller</a>
+          </p>
+          <p class="text-sm mt-1">Demo Credentials: Email => <code>admin@gmail.com</code> | Password => <code>admin123</code></p>
+          <ul class="list-disc pl-5 text-gray-700">
+            <li>Built a full-stack e-commerce platform with <strong>React</strong> frontend, <strong>Node.js/Express</strong> backend, and <strong>MongoDB</strong> for data persistence, enabling seamless grocery shopping.</li>
+            <li>Designed a seller-facing Admin Panel for product management, including add, update, and delete functionalities, improving catalog oversight.</li>
+            <li>Ensured responsive design and optimized API workflows for smooth browsing and cart management across devices.</li>
+            <li><strong>Technologies:</strong> React, Node.js, Express.js, MongoDB</li>
+          </ul>
+        </div>
+
+        <!-- Watch Together -->
+        <div class="project-item mb-6">
+          <p class="item-title font-semibold text-lg">Watch Together - Synchronized Video Platform</p>
+          <p class="text-sm text-blue-600"><a href="https://yt-collaborate-watch.vercel.app/" target="_blank" rel="noopener">Live Demo: https://yt-collaborate-watch.vercel.app/</a></p>
+          <ul class="list-disc pl-5 text-gray-700">
+            <li>Created a <strong>Next.js</strong> application for real-time synchronized video watching, supporting YouTube and Google Drive video links.</li>
+            <li>Integrated <strong>WebSockets</strong> for real-time playback synchronization and <strong>WebRTC</strong> for low-latency text and voice chat, enhancing collaborative user experience.</li>
+            <li>Enabled room-based sharing for seamless group video sessions with responsive design.</li>
+            <li><strong>Technologies:</strong> Next.js, WebSockets, WebRTC</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+     <section class="section-content px-6">
+        <h2 class="section-title">Technical Skills</h2>
+        <ul >
+          <li>
+            <strong>Technologies:</strong>
+            <ul class="list-disc pl-5  text-gray-700">
+              <li>Full-Stack Development: Proficient in designing and developing web applications with modern frameworks.</li>
+              <li>Frontend Frameworks: Strong knowledge of React for building interactive user interfaces.</li>
+              <li>State Management: Experience with Zustand for efficient state management in React applications.</li>
+              <li>Backend Development: Skilled in Node.js and Express for building scalable server-side applications.</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Programming Languages:</strong>
+            <ul class="list-disc pl-5 text-gray-700">
+              <li>JavaScript: Strong knowledge in JavaScript for both frontend and backend development.</li>
+              <li>TypeScript: Basic understanding of TypeScript for enhanced JavaScript development.</li>
+              <li>MongoDB: Experience with MongoDB for NoSQL database management.</li>
+              <li>React Native: Familiar with React Native for building cross-platform mobile applications.</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Frontend Development:</strong>
+            <ul class="list-disc pl-5 text-gray-700">
+              <li>Tailwind CSS: Skilled in using Tailwind CSS for responsive and utility-first styling.</li>
+              <li>Component Libraries: Proficient in integrating reusable components for faster UI development.</li>
+              <li>UI Libraries: Familiarity with custom styling and UI libraries for responsive design.</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Tools and Software:</strong>
+            <ul class="list-disc pl-5 text-gray-700">
+              <li>VS Code: Experienced in using Visual Studio Code as a primary development environment.</li>
+              <li>Git: Proficient with Git for version control and collaborative development.</li>
+              <li>Postman: Knowledgeable in using Postman for API testing and debugging.</li>
+              <li>Database Management: Skilled in managing databases with MongoDB and NoSQL solutions.</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Concepts:</strong>
+            <ul class="list-disc pl-5 text-gray-700">
+              <li>RESTful APIs: Understanding of REST architecture and designing RESTful services.</li>
+              <li>Data Structures and Algorithms (DSA): Proficient in DSA for solving complex coding challenges.</li>
+              <li>MVC Architecture: Familiar with Model-View-Controller architecture in backend applications.</li>
+              <li>Authentication and Authorization: Experience with user authentication and access control in web apps.</li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Education Section -->
+      <section class="section-content px-6 pb-6">
+        <h2 class="section-title">Education</h2>
+
+        <div class="education-item">
+          <div class="flex justify-between">
+            <p class="item-title">BTech in Computer Science and Engineering (CSE)</p>
+            <p class="date">Aug 2022 – June 2025</p>
+          </div>
+          <p class="text-sm">Tula’s Institute</p>
+          <ul class="list-disc pl-5  text-gray-700">
+            <li>CGPA: 7.68/10.0</li>
+            <li>
+              While studying BTech in CSE at Tula’s Institute, I gained skills in React, Node.js, and MongoDB.
+              Regularly working on full-stack projects, I’ve expanded my expertise in building scalable, real-life solutions.
+            </li>
+          </ul>
+        </div>
+
+        <div class="education-item mt-4">
+          <div class="flex justify-between">
+            <p class="item-title">Diploma in Mechanical Engineering</p>
+            <p class="date">Aug 2018 – May 2021</p>
+          </div>
+          <p class="text-sm">G P Sitamarhi</p>
+          <ul class="list-disc pl-5  text-gray-700">
+            <li>CGPA: 8.23/10.0</li>
+            <li>
+              During my diploma in Mechanical Engineering at G P Sitamarhi, I gained practical experience in machinery,
+              hydraulics, and related applications. My major project on a mechanical arm introduced me to basic control
+              systems, adding valuable technical skills to my foundation.
+            </li>
+          </ul>
+        </div>
+
+        <div class="education-item mt-4">
+          <div class="flex justify-between">
+            <p class="item-title">10th Standard</p>
+            <p class="date">March 2016 – April 2018</p>
+          </div>
+          <p class="text-sm">High School Jajuar, Muzaffarpur </p>
+          <ul class="list-disc pl-5 text-gray-700">
+            <li>Percentage: 67%</li>
+            <li>
+              While studying at High School Jajuar , Muzaffarpur, I developed a strong foundation in
+              Physics, Mathematics, and Social Science. These subjects helped me build analytical skills.
+            </li>
+          </ul>
+        </div>
+
+      </section>
+    </div>
+  </body>
+</html>
